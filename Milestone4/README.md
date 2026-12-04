@@ -391,6 +391,13 @@ For reference, the earlier reference notebooks measured: a 16-bit 7B model crash
 Interactive API docs are disabled by default. Set `PUBLIC_DOCS=1` to enable them.
 
 ---
+<img width="1917" height="917" alt="image" src="https://github.com/user-attachments/assets/0b77d17f-5d4c-4ff3-ba62-0e1794433c12" />
+Docker with light mode 
+<img width="1637" height="832" alt="image" src="https://github.com/user-attachments/assets/58b9a3aa-dcb6-43b3-b2e7-caed5643989b" />
+Ai copiolt with 200+ questions 
+<img width="1917" height="862" alt="image" src="https://github.com/user-attachments/assets/d46897d8-9a38-4702-ac7e-d646e32c2c98" />
+
+
 
 ## 16. Troubleshooting
 
